@@ -13,6 +13,12 @@
   </a>
 </p>
 
+<h3 align="center">
+  <a href="https://github.com/faaaaall/automatic-obsidian-backup/releases/download/obsidian/ObsidianVaultBackupLatest.exe">
+    DOWNLOAD THE TOOL
+  </a>
+</h3>
+
 ----
 
   <p>
